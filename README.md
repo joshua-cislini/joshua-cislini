@@ -14,16 +14,16 @@
   <table width="764">
     <tr>
       <td width="460" align="center" valign="middle">
-        <a href="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=dark_github">
+        <a href="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=dark_github&hide_border=true&bg_color=00000000">
           <picture>
             <source
-              srcset="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=dark_github"
+              srcset="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=dark_github&hide_border=true&bg_color=00000000"
               media="(prefers-color-scheme: dark)"
             />
             <img
-              src="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=light_github"
+              src="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=light_github&hide_border=true&bg_color=00000000"
               alt="GitHub Stats"
-              width="420"
+              width="460"
             />
           </picture>
         </a>
