@@ -6,17 +6,36 @@
 ---
 
 <p align="center">
-  <a href="https://joshuacislini.com/"><img src="https://joshuacislini.com/assets/og-image.png" alt="OG-Image" width="380"></a>
-  <a href="https://joshuacislini.com/"><img src="https://joshuacislini.com/assets/logo.png" alt="Logo" width="380"></a>
+  <a href="https://joshuacislini.com/"><img src="https://joshuacislini.com/assets/og-image.png" alt="OG-Image" width="380" /></a>
+  <a href="https://joshuacislini.com/"><img src="https://joshuacislini.com/assets/logo.png" alt="Logo" width="380" /></a>
 </p>
 
----
-
-[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa)](https://github.com/sponsors/joshua-cislini)
-
-[![Ping](https://cronitor.io/badges/k4rpMj/production/adOit7pOBjJUcpzIFfJkNh2bf24.svg)](https://joshua-cislini.cronitorstatus.com/)
-[![Chart Update](https://cronitor.io/badges/pdup24/production/y1WqYRA3IiG5c7NpAdDeyDiyrG0.svg)](https://joshua-cislini.cronitorstatus.com/)
-[![Captcha](https://cronitor.io/badges/r5Q0I4/production/t8aDBthgH25cAaQw1rYV7BVUgH4.svg)](https://joshua-cislini.cronitorstatus.com/)
+<div align="center">
+  <table width="764">
+    <tr>
+      <td width="460" align="center" valign="middle">
+        <a href="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=dark_github">
+          <img src="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=dark_github" alt="GitHub Stats" width="420" />
+        </a>
+      </td>
+      <td width="304" align="center" valign="middle">
+        <a href="https://github.com/sponsors/joshua-cislini">
+          <img src="https://img.shields.io/badge/Sponsor-%E2%9D%A4-ea4aaa" alt="Sponsor" />
+        </a>
+        <br /><br />
+        <a href="https://joshua-cislini.cronitorstatus.com/">
+          <img src="https://cronitor.io/badges/k4rpMj/production/adOit7pOBjJUcpzIFfJkNh2bf24.svg" alt="Ping" />
+        </a><br />
+        <a href="https://joshua-cislini.cronitorstatus.com/">
+          <img src="https://cronitor.io/badges/pdup24/production/y1WqYRA3IiG5c7NpAdDeyDiyrG0.svg" alt="Chart Update" />
+        </a><br />
+        <a href="https://joshua-cislini.cronitorstatus.com/">
+          <img src="https://cronitor.io/badges/r5Q0I4/production/t8aDBthgH25cAaQw1rYV7BVUgH4.svg" alt="Captcha" />
+        </a>
+      </td>
+    </tr>
+  </table>
+</div>
 
 ---
 
