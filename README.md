@@ -13,3 +13,4 @@
 > **Disclaimer:**\
 > I am by no means a web developer. My background is primarily in C, embedded C, C++, and C#. \
 > Any web projects here are built purely for recreational purposes with the assistance of AI coding agents.
+> That said, the overall design and layout of this portfolio are entirely my own ideas, and my logo was designed completely from scratch without any generative AI.
