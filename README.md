@@ -5,7 +5,7 @@
 
 <p align="center">
   <a href="https://joshuacislini.com/"><img src="https://joshuacislini.com/assets/og-image.png" alt="OG-Image" width="380"></a>
-  <a href="https://joshuacislini.com/"><img src="https://raw.githubusercontent.com/joshua-cislini/joshua-cislini/main/logo.png" alt="Logo" width="380"></a>
+  <a href="https://joshuacislini.com/"><img src="https://joshuacislini.com/assets/logo.png" alt="Logo" width="380"></a>
 </p>
 
 ![Ping](https://cronitor.io/badges/k4rpMj/production/adOit7pOBjJUcpzIFfJkNh2bf24.svg) ![Captcha](https://cronitor.io/badges/r5Q0I4/production/t8aDBthgH25cAaQw1rYV7BVUgH4.svg) ![Chart Update](https://cronitor.io/badges/pdup24/production/y1WqYRA3IiG5c7NpAdDeyDiyrG0.svg) 
