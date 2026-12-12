@@ -15,7 +15,17 @@
     <tr>
       <td width="460" align="center" valign="middle">
         <a href="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=dark_github">
-          <img src="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=dark_github" alt="GitHub Stats" width="420" />
+          <picture>
+            <source
+              srcset="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=dark_github"
+              media="(prefers-color-scheme: dark)"
+            />
+            <img
+              src="https://github-stats-extended.vercel.app/api/top-langs?username=joshua-cislini&layout=compact&langs_count=4&theme=light_github"
+              alt="GitHub Stats"
+              width="420"
+            />
+          </picture>
         </a>
       </td>
       <td width="304" align="center" valign="middle">
